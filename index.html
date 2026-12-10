@@ -9,8 +9,11 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23082a2f'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='44' fill='%23eed9a8'%3E譯%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <script src="light-tunnel.js" defer></script>
 </head>
 <body>
+  <div id="lightTunnel" class="site-light-tunnel" aria-hidden="true"></div>
+  <div class="light-tunnel-shade" aria-hidden="true"></div>
   <a class="skip-link" href="#main">跳至內容</a>
   <header class="site-header">
     <a href="#about" class="brand" aria-label="府城時空譯碼，回到開頭"><span class="seal" aria-hidden="true">譯</span><span>府城時空譯碼</span></a>
@@ -192,7 +195,7 @@
       <div class="container afterword-layout"><div class="afterword-copy reveal"><p class="eyebrow">遊戲落幕，好奇繼續</p><h2>從一張謎底卡，<br>找到下一個問題。</h2><p>終局可點開謎底卡，查看完整牌面與 Hashtag。讓遊戲中的人物、地點與事件，成為下一次自主探索的起點。</p><a class="button outline" href="#play">回看遊戲玩法</a></div><button class="image-button ending-card reveal" data-full="assets/reveal.webp" aria-label="放大終局謎底卡與關鍵字實際畫面"><img src="assets/reveal.webp" alt="終局石門謎底卡，附有石門戰役、阿祿古、四重溪與石門山等延伸探索關鍵字" loading="lazy"></button></div>
     </section>
   </main>
-  <footer class="site-footer container"><a class="brand" href="#about"><span class="seal" aria-hidden="true">譯</span><span>府城時空譯碼</span></a><p>實體的選擇，數位的線索，三人的歷史推理。</p><a class="text-link" href="#about">回到開頭</a></footer>
+  <footer class="site-footer container"><a class="brand" href="#about"><span class="seal" aria-hidden="true">譯</span><span>府城時空譯碼</span></a><p>實體的選擇，數位的線索，三人的歷史推理。</p><button id="backgroundMotion" class="background-motion" aria-pressed="true">暫停背景動態</button><a class="text-link" href="#about">回到開頭</a></footer>
   <dialog id="imageDialog" class="image-dialog" aria-label="App 實際畫面放大檢視"><button id="closeDialog" aria-label="關閉放大畫面">×</button><img id="dialogImage" alt=""><p id="dialogCaption"></p></dialog>
 </body>
 </html>

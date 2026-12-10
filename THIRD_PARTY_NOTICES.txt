@@ -1,0 +1,15 @@
+Light Tunnel background
+Copyright (c) 2026 David Haz / React Bits
+Source: https://github.com/DavidHDev/react-bits/tree/main/src/content/Backgrounds/LightTunnel
+Reference: https://reactbits.dev/tools/background-studio?bg=light-tunnel
+License: MIT + Commons Clause. Full terms in assets/REACTBITS-LICENSE.txt.
+
+The official WebGL2 shader and compilation helpers are adapted for this specific
+Fucheng tabletop introduction website. The React component lifecycle is replaced
+with a browser-native controller, restrained teal/gold settings, a pixel budget,
+frame-rate limiting, reduced-motion handling and static fallback.
+
+The effect is integrated as part of this website, not offered as a standalone
+component library, background pack, or hosted background editor.
+
+Noto Serif TC font license: assets/FONT-LICENSE.txt.
